@@ -1,0 +1,52 @@
+# Build outputs
+bin/
+build/
+dist/
+out/
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Project files
+*.classpath
+*.project
+.settings/
+.gradle/
+*.iml
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# System files
+*.log
+*.tmp
+.env
+.env.local
+
+# Keep source files
+!src/
+!src/**/*.java

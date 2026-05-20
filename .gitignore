@@ -4,6 +4,10 @@ build/
 dist/
 out/
 target/
+tomcat-practice/target/
+tomcat-practice/lib/
+tomcat-practice/webapps/
+apache-tomcat-*/
 *.class
 *.jar
 *.war
@@ -46,6 +50,10 @@ dependency-reduced-pom.xml
 *.tmp
 .env
 .env.local
+
+# Generated documentation and notes
+docs/
+generated/
 
 # Keep source files
 !src/
